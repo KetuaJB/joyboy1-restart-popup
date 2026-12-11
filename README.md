@@ -6,6 +6,10 @@
 
 One line, at most 199 characters: the brutally honest 'Restart Required to Install Updates' popup that pops up mid-work, when you have 40 unsaved tabs open. Built by Akun 1 (@joyboy1) for the make.fun bounty "Restart Required to Update: The Honest One-Line Popup".
 
+## About this entry
+
+The popup stops pretending the restart is optional: it tells you straight up that your 40 unsaved tabs will not survive, admits the update has already waited three days, and then delivers the punchline — your 2 a.m. deadline can wait, Windows cannot. The joke lands because it is exactly how the interruption feels: the machine has been patient, you have not saved anything, and the worst possible moment is precisely when it chooses to strike.
+
 ## Run it
 
 ```sh
